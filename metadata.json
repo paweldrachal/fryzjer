@@ -1,0 +1,7 @@
+{
+  "name": "Atelier Fryzjerskie Premium",
+  "description": "Profesjonalny wizualizator metamorfoz fryzjerskich klasy premium, wykorzystujący zaawansowaną technologię do realistycznego projektowania stylu.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
